@@ -1,0 +1,31 @@
+# Generated submission files (keep out of version control per AGENTS.md & SUBMISSION.md)
+/output.csv
+/code.zip
+/chat_transcript.zip
+submission-stage/
+
+# Development log & staged coding-agent traces
+/log.txt
+/agent-trace/
+/agent-trace.zip
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / IDE / OS artifacts
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local environment secrets (keep code/.env.example tracked)
+.env
+.env.*
+!.env.example
+*.key
+*.pem

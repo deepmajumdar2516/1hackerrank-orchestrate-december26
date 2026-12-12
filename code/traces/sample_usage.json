@@ -1,0 +1,17 @@
+{
+  "total_requests": 37,
+  "llm_cases": 0,
+  "fallback_cases": 37,
+  "total_model_calls": 0,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "total_tokens": 0,
+  "avg_tokens_per_request": 0.0,
+  "estimated_total_cost_usd": 0,
+  "estimated_cost_per_request_usd": 0.0,
+  "per_model": [],
+  "provider": "local-deterministic-ocr",
+  "model_name": "deterministic-marketing-engine+winrt-ocr-ffmpeg",
+  "llm_enabled": false,
+  "vlm_enabled": false
+}
